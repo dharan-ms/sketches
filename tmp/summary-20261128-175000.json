@@ -1,0 +1,4 @@
+{
+  "summary": "User reported the site still doesn't open in their Chrome (dev server on localhost:5174 shows blank). Since the dev server works in other browsers and the wallet extension error was proven harmless, switched to serving the production build: ran npm run build and started vite preview on http://127.0.0.1:4173, which serves a single bundled JS/CSS file instead of hundreds of dev modules. Verified in a clean Chromium that it mounts at full height even with the window.ethereum conflict simulated.",
+  "current_status": "Rebuild complete. Production build in dist/ is being served at http://127.0.0.1:4173 for the user to open in Chrome; dev server on 5174 still runs in the user's terminal. Awaiting confirmation that the preview URL works in their Chrome; if not, need DevTools Console/Network details."
+}

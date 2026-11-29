@@ -1,0 +1,4 @@
+{
+  "summary": "User asked to replace the About overlay text with their own bio (Dharan, Developer, UI/UX Designer, Applied AI Engineer). Replaced the four original paragraphs and their spacers in src/components/InfoOverlay.jsx with a single paragraph of the supplied text, keeping the overlay's font and size. Rebuilt; verified the overlay shows the new text at 1440 and 390 px with no console errors.",
+  "current_status": "Rebuild complete with the custom About text; hover tilt and click scribbles from the prior turn are still in place. Dev server on localhost:5174 hot-reloads the change; preview on 127.0.0.1:4173 serves the latest build."
+}

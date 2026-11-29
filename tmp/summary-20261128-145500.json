@@ -1,0 +1,4 @@
+{
+  "summary": "User reported a blank page at localhost:5173. Found two Vite dev servers running at once (one on 127.0.0.1, one on ::1) sharing node_modules/.vite, which can corrupt the dependency cache and blank the page in a real browser. Killed both, cleared node_modules/.vite, and restarted a single dev server. Also fixed a header bug at tablet widths where the tagline SVG was squeezed (added flex:none to .fit); verified it matches the original at 1024 and 900.",
+  "current_status": "Rebuild is complete and renders correctly in headless Chrome at all breakpoints; one clean dev server is running on localhost:5173. User should hard-reload (Cmd+Shift+R) and reset browser zoom."
+}

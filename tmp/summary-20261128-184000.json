@@ -1,0 +1,4 @@
+{
+  "summary": "User asked to replace the footer copyright line with 'TZ THE DR'. Changed the text in src/components/Footer.jsx from '© 2025 Rocco Barbaro' to 'TZ THE DR' (same styling). Verified at 1440 and 390 px with no console errors; build passes.",
+  "current_status": "Footer now reads TZ THE DR. Header logo, header links and About text were changed in earlier turns. The artwork names are unchanged. Dev server on localhost:5174 hot-reloads; preview on 127.0.0.1:4173 serves the latest build."
+}
